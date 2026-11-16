@@ -23,6 +23,11 @@
       "note": "Первый оружейник — новый класс с уроном от защиты."
     },
     {
+      "characterId": "phoenix",
+      "tier": "S",
+      "role": "anomaly-dps"
+    },
+    {
       "characterId": "aria",
       "tier": "S",
       "role": "anomaly-dps"

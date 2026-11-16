@@ -26,6 +26,14 @@
     },
     {
       "members": [
+        "phoenix",
+        "velina",
+        "remielle"
+      ],
+      "damageType": "anomaly-dps"
+    },
+    {
+      "members": [
         "aria",
         "nangong-yu",
         "sunna"
