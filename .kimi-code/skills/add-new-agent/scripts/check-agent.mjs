@@ -4,14 +4,14 @@
  * файл портрета на диске, подписи для атрибута и специализации, дубли
  * и участие в командах. Запуск из корня проекта:
  *
- *   node .claude/skills/add-new-agent/scripts/check-agent.mjs <id>
+ *   node .kimi-code/skills/add-new-agent/scripts/check-agent.mjs <id>
  */
 import fs from "node:fs";
 
 const id = process.argv[2];
 
 if (!id) {
-  console.error("Укажи id агента: node .claude/skills/add-new-agent/scripts/check-agent.mjs <id>");
+  console.error("Укажи id агента: node .kimi-code/skills/add-new-agent/scripts/check-agent.mjs <id>");
   process.exit(2);
 }
 
