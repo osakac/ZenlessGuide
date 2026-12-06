@@ -23,6 +23,12 @@
       "note": "Первый оружейник — новый класс с уроном от защиты."
     },
     {
+      "characterId": "sunbringer",
+      "tier": "S",
+      "role": "pure-dps",
+      "note": "Оружейник с тремя боевыми обликами и уроном от защиты."
+    },
+    {
       "characterId": "phoenix",
       "tier": "S",
       "role": "anomaly-dps"
@@ -62,6 +68,11 @@
     },
     {
       "characterId": "norma",
+      "tier": "S",
+      "role": "support"
+    },
+    {
+      "characterId": "ju-fufu",
       "tier": "S",
       "role": "support"
     },

@@ -127,6 +127,22 @@
         "yuzuha"
       ],
       "damageType": "anomaly-dps"
+    },
+    {
+      "members": [
+        "yixuan",
+        "ju-fufu",
+        "lucia"
+      ],
+      "damageType": "pure-dps"
+    },
+    {
+      "members": [
+        "yidhari",
+        "ju-fufu",
+        "lucia"
+      ],
+      "damageType": "pure-dps"
     }
   ]
 }
