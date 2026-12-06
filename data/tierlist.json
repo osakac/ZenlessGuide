@@ -51,6 +51,11 @@
       "note": "Носитель атрибута Ветер."
     },
     {
+      "characterId": "roxy",
+      "tier": "S",
+      "role": "support"
+    },
+    {
       "characterId": "dialyn",
       "tier": "S",
       "role": "support",

@@ -10,6 +10,14 @@
     },
     {
       "members": [
+        "claret",
+        "roxy",
+        "rina"
+      ],
+      "damageType": "pure-dps"
+    },
+    {
+      "members": [
         "ye-shunguang",
         "sunna",
         "zhao"
