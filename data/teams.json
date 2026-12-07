@@ -18,6 +18,30 @@
     },
     {
       "members": [
+        "sunbringer",
+        "roxy",
+        "robin"
+      ],
+      "damageType": "pure-dps"
+    },
+    {
+      "members": [
+        "sunbringer",
+        "norma",
+        "robin"
+      ],
+      "damageType": "pure-dps"
+    },
+    {
+      "members": [
+        "sunbringer",
+        "ju-fufu",
+        "robin"
+      ],
+      "damageType": "pure-dps"
+    },
+    {
+      "members": [
         "ye-shunguang",
         "sunna",
         "zhao"

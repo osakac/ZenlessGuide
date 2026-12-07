@@ -51,6 +51,11 @@
       "note": "Носитель атрибута Ветер."
     },
     {
+      "characterId": "robin",
+      "tier": "S",
+      "role": "support"
+    },
+    {
       "characterId": "roxy",
       "tier": "S",
       "role": "support"
