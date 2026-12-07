@@ -43,9 +43,9 @@ export function Portrait({
         sizes={sizes}
         preload={preload}
         loading={eager ? "eager" : undefined}
-        // SVG оптимизатору изображений прогонять незачем: он и так векторный.
-        // Портреты персонажей — webp, они проходят обычную оптимизацию.
-        unoptimized={src.endsWith(".svg")}
+        // Портреты уже подготовлены в WebP: отдаём их напрямую, без
+        // повторной обработки и устаревающего кэша оптимизатора.
+        unoptimized
         className="object-cover pointer-events-none"
       />
       {children}
