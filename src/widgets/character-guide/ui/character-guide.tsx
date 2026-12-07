@@ -119,27 +119,42 @@ export function CharacterGuide({ character, teams = [] }: CharacterGuideProps) {
       {buildGuide && hasStatPriority ? (
         <GuideSection title="Приоритет статов">
           {buildGuide.mainStats?.length ? (
-            <dl className="mb-4 flex flex-col gap-2">
+            <dl className="grid grid-cols-3 gap-2 sm:gap-3">
               {buildGuide.mainStats.map((entry) => (
-                <div key={entry.slot} className="flex justify-between gap-3 border-b py-1.5">
-                  <dt className="text-sm text-muted-foreground">{entry.slot}</dt>
-                  <dd className="text-sm font-medium">{entry.stat}</dd>
+                <div
+                  key={entry.slot}
+                  className="relative min-w-0 overflow-hidden rounded-lg border bg-linear-to-b from-primary/10 to-muted/30 px-2 py-4 text-center shadow-sm before:absolute before:inset-x-5 before:top-0 before:h-px before:bg-primary/70 sm:px-4 sm:py-5"
+                >
+                  <dt className="text-xs font-semibold tracking-[0.12em] text-primary uppercase">
+                    {entry.slot}
+                  </dt>
+                  <dd className="mt-2 text-xs leading-5 font-semibold text-balance sm:text-base">
+                    {entry.stat}
+                  </dd>
                 </div>
               ))}
             </dl>
           ) : null}
 
           {buildGuide.subStats?.length ? (
-            <div className="flex flex-wrap gap-2">
-              <span className="text-sm text-muted-foreground">Доп. статы:</span>
-              {buildGuide.subStats.map((stat) => (
-                <span
-                  key={stat}
-                  className="rounded-md border bg-muted px-2 py-0.5 text-xs"
-                >
-                  {stat}
-                </span>
-              ))}
+            <div className="mt-3 flex flex-col gap-2 rounded-lg border bg-muted/30 px-4 py-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-2">
+              <span className="shrink-0 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+                Доп. статы
+              </span>
+              <ol className="flex flex-wrap gap-2">
+                {buildGuide.subStats.map((stat, index) => (
+                  <li key={stat} className="flex items-center gap-2">
+                    {index > 0 ? (
+                      <span aria-hidden="true" className="text-muted-foreground">
+                        &gt;
+                      </span>
+                    ) : null}
+                    <span className="rounded-md border bg-background/60 px-2 py-1 text-xs font-medium">
+                      {stat}
+                    </span>
+                  </li>
+                ))}
+              </ol>
             </div>
           ) : null}
         </GuideSection>
